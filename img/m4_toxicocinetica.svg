@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="300" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Toxicocinética (ADME): o caminho da substância no corpo</text>
+<g text-anchor="middle" fill="#222" font-size="12">
+<rect x="20" y="55" width="190" height="130" rx="10" fill="#e8f5e1" stroke="#27ae60"/><text x="115" y="80" font-size="15" font-weight="700" fill="#1e7a45">A — Absorção</text><text x="115" y="104">entrada no sangue</text><text x="115" y="124">vias: oral, inalada,</text><text x="115" y="142">injetada, pele, mucosas</text>
+<rect x="240" y="55" width="190" height="130" rx="10" fill="#e3eef8" stroke="#2e86c1"/><text x="335" y="80" font-size="15" font-weight="700" fill="#1f5f8b">D — Distribuição</text><text x="335" y="104">o sangue leva aos órgãos</text><text x="335" y="124">e tecidos (gordura,</text><text x="335" y="142">cérebro, fígado)</text>
+<rect x="460" y="55" width="190" height="130" rx="10" fill="#f6ead2" stroke="#b9770e"/><text x="555" y="80" font-size="15" font-weight="700" fill="#7a4f0a">M — Metabolismo</text><text x="555" y="104">principalmente no fígado:</text><text x="555" y="124">vira <tspan font-weight="700">metabólito</tspan></text><text x="555" y="142">(ex.: cocaína → benzoilecgonina)</text>
+<rect x="680" y="55" width="200" height="130" rx="10" fill="#efe3f5" stroke="#8e44ad"/><text x="780" y="80" font-size="15" font-weight="700" fill="#5b2c6f">E — Excreção</text><text x="780" y="104">rins (urina), bile/fezes,</text><text x="780" y="124">pulmões (álcool no hálito),</text><text x="780" y="142">suor, cabelo</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="212" y1="120" x2="236" y2="120"/><line x1="432" y1="120" x2="456" y2="120"/><line x1="652" y1="120" x2="676" y2="120"/></g>
+<rect x="20" y="210" width="860" height="72" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="35" y="235" font-size="13" fill="#333"><tspan font-weight="700">Toxicocinética</tspan> = o que o corpo faz com a substância (ADME).</text>
+<text x="35" y="257" font-size="13" fill="#333"><tspan font-weight="700">Toxicodinâmica</tspan> = o que a substância faz com o corpo (onde age, qual efeito, como mata).</text>
+<text x="35" y="277" font-size="12" fill="#7a1f1f">Achar o metabólito mostra que a substância foi metabolizada, ou seja, que a pessoa estava viva quando a recebeu.</text>
+</svg>

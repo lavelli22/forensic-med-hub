@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="400" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Integração das fontes: a conclusão nasce da convergência</text>
+<g opacity=".55"><circle cx="360" cy="165" r="115" fill="#5dade2"/><circle cx="540" cy="165" r="115" fill="#f5b041"/><circle cx="360" cy="285" r="115" fill="#58d68d"/><circle cx="540" cy="285" r="115" fill="#af7ac5"/></g>
+<g text-anchor="middle" font-size="13" fill="#111">
+<text x="300" y="120" font-weight="700" font-size="14">LOCAL DE CRIME</text><text x="300" y="140">posição, vestígios,</text><text x="300" y="156">manchas, arma</text>
+<text x="600" y="120" font-weight="700" font-size="14">NECROPSIA</text><text x="600" y="140">lesões, causa,</text><text x="600" y="156">mecanismo, IPM</text>
+<text x="300" y="320" font-weight="700" font-size="14">EXAMES</text><text x="300" y="340">DNA, toxicologia,</text><text x="300" y="356">balística, histologia</text>
+<text x="600" y="320" font-weight="700" font-size="14">INVESTIGAÇÃO</text><text x="600" y="340">testemunhas, câmeras,</text><text x="600" y="356">histórico, documentos</text>
+</g>
+<circle cx="450" cy="225" r="46" fill="#7a1f1f"/><text x="450" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">RECONS-</text><text x="450" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">TRUÇÃO</text>
+<g font-size="12" fill="#333"><text x="680" y="215" font-weight="700" fill="#7a1f1f">Regras</text><text x="680" y="235">• cada fonte confirma</text><text x="680" y="251">  ou contradiz as outras</text><text x="680" y="271">• contradição = investigar,</text><text x="680" y="287">  nunca ignorar</text>
+<text x="30" y="215" font-weight="700" fill="#7a1f1f">Atenção</text><text x="30" y="235">a perícia deve trabalhar</text><text x="30" y="251">primeiro com os vestígios;</text><text x="30" y="271">testemunhos entram para</text><text x="30" y="287">serem testados</text></g>
+</svg>

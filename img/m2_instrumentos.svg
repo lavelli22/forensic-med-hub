@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" font-family="Segoe UI, Arial, sans-serif">
+<style>.card{fill:#fff;stroke:#c9a9a9;stroke-width:1.5}.t{font-size:17px;font-weight:700;fill:#7a1f1f;text-anchor:middle}.s{font-size:12px;fill:#555;text-anchor:middle}.w{font-size:14px;font-weight:700;fill:#222;text-anchor:middle}.f{fill:#8b1a1a}</style>
+<rect width="900" height="530" fill="#faf6f6"/>
+<!-- 1 perfurante -->
+<g transform="translate(15,15)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Perfurante</text><text class="s" x="140" y="50">Ex.: agulha, prego, furador de gelo</text>
+<line x1="40" y1="125" x2="150" y2="125" stroke="#555" stroke-width="3"/><ellipse cx="44" cy="125" rx="5" ry="3" fill="none" stroke="#555"/><path d="M150 122 L162 125 L150 128Z" fill="#555"/>
+<circle cx="220" cy="125" r="10" fill="#e8b4b4"/><circle cx="220" cy="125" r="4" class="f"/>
+<text class="w" x="140" y="205">Ferida punctória</text><text class="s" x="140" y="225">Pressão em um ponto; afasta as fibras</text></g>
+<!-- 2 cortante -->
+<g transform="translate(310,15)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Cortante</text><text class="s" x="140" y="50">Ex.: navalha, bisturi, lâmina, caco de vidro</text>
+<path d="M40 125 L150 114 L162 122 L150 130 Z" fill="#c9c9c9" stroke="#555"/>
+<path d="M180 125 Q212 118 248 125 Q212 132 180 125Z" class="f"/><line x1="248" y1="125" x2="270" y2="126" stroke="#c77" stroke-width="1.5"/>
+<text class="s" x="252" y="150" style="font-size:10px">cauda</text>
+<text class="w" x="140" y="205">Ferida incisa</text><text class="s" x="140" y="225">Deslizamento do gume sob pressão</text></g>
+<!-- 3 contundente -->
+<g transform="translate(605,15)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Contundente</text><text class="s" x="140" y="50">Ex.: martelo, pedra, soco, queda, veículo</text>
+<rect x="45" y="92" width="64" height="28" rx="3" fill="#777"/><rect x="72" y="120" width="10" height="62" fill="#a0703c"/>
+<ellipse cx="218" cy="123" rx="46" ry="30" fill="#c9a0dc" opacity=".55"/>
+<path d="M190 112 L200 104 L208 113 L222 101 L230 114 L246 108 L238 123 L250 134 L230 131 L222 143 L210 130 L196 139 L198 124Z" class="f" stroke="#5a0e0e"/>
+<line x1="205" y1="117" x2="214" y2="127" stroke="#e8b4b4" stroke-width="2"/><line x1="226" y1="118" x2="232" y2="127" stroke="#e8b4b4" stroke-width="2"/>
+<text class="w" x="140" y="205">Ferida contusa / equimose</text><text class="s" x="140" y="225">Pressão, choque ou compressão</text></g>
+<!-- 4 perfurocortante -->
+<g transform="translate(15,270)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Perfurocortante</text><text class="s" x="140" y="50">Ex.: faca, punhal, canivete</text>
+<path d="M40 120 L140 117 Q160 120 168 125 L40 130Z" fill="#c9c9c9" stroke="#555"/><rect x="18" y="119" width="24" height="12" rx="3" fill="#a0703c"/>
+<path d="M194 113 Q222 110 256 125 Q222 140 194 137 Q186 125 194 113Z" class="f"/>
+<text class="s" x="190" y="160" style="font-size:10px">rombo</text><text class="s" x="258" y="160" style="font-size:10px">agudo</text>
+<text class="w" x="140" y="205">Ferida perfuroincisa</text><text class="s" x="140" y="225">Perfura com a ponta e corta com o gume</text></g>
+<!-- 5 cortocontundente -->
+<g transform="translate(310,270)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Cortocontundente</text><text class="s" x="140" y="50">Ex.: machado, facão, foice, enxada, dentes</text>
+<path d="M58 92 L108 104 L108 142 L58 154 Q46 123 58 92Z" fill="#888"/><rect x="108" y="118" width="62" height="10" fill="#a0703c"/>
+<ellipse cx="222" cy="124" rx="44" ry="16" fill="#c9a0dc" opacity=".6"/><path d="M182 124 Q222 115 262 124 Q222 133 182 124Z" class="f"/>
+<text class="w" x="140" y="205">Ferida cortocontusa</text><text class="s" x="140" y="225">Gume + peso/força: corta e esmaga</text></g>
+<!-- 6 perfurocontundente -->
+<g transform="translate(605,270)"><rect class="card" width="280" height="240" rx="10"/>
+<text class="t" x="140" y="30">Perfurocontundente</text><text class="s" x="140" y="50">Ex.: projétil de arma de fogo, ponta romba</text>
+<path d="M50 110 L104 110 Q136 122 104 134 L50 134Z" fill="#c8963c" stroke="#8a6420"/>
+<circle cx="220" cy="122" r="17" fill="#f2d0d0"/><circle cx="220" cy="122" r="12" fill="#c97a7a"/><circle cx="220" cy="122" r="7" fill="#2a0505"/>
+<text class="w" x="140" y="205">Ferida perfurocontusa</text><text class="s" x="140" y="225">Perfura e contunde ao mesmo tempo</text></g>
+</svg>

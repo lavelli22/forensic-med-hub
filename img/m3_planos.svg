@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<defs><g id="f" fill="#f1d9c9" stroke="#b08b78"><circle cx="0" cy="40" r="24"/><rect x="-34" y="68" width="68" height="120" rx="14"/><rect x="-56" y="72" width="18" height="110" rx="8"/><rect x="38" y="72" width="18" height="110" rx="8"/><rect x="-30" y="190" width="26" height="120" rx="10"/><rect x="4" y="190" width="26" height="120" rx="10"/></g>
+<g id="p" fill="#f1d9c9" stroke="#b08b78"><circle cx="0" cy="40" r="24"/><rect x="-20" y="68" width="40" height="120" rx="14"/><rect x="-9" y="72" width="18" height="110" rx="8"/><rect x="-14" y="190" width="28" height="120" rx="10"/><path d="M14 300 L34 310 L14 310Z"/></g></defs>
+<rect width="900" height="400" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Planos anatômicos de referência (posição anatômica)</text>
+<g transform="translate(150,40)"><use href="#f"/><rect x="-3" y="0" width="6" height="320" fill="#c0392b" opacity=".75"/></g>
+<g transform="translate(450,40)"><use href="#p"/><rect x="-3" y="0" width="6" height="320" fill="#2e86c1" opacity=".75"/></g>
+<g transform="translate(750,40)"><use href="#f"/><rect x="-90" y="150" width="180" height="6" fill="#27ae60" opacity=".85"/></g>
+<g text-anchor="middle" fill="#222">
+<text x="150" y="372" font-size="15" font-weight="700" fill="#c0392b">Sagital (mediano)</text><text x="150" y="390" font-size="12">divide em direita e esquerda</text>
+<text x="450" y="372" font-size="15" font-weight="700" fill="#2e86c1">Frontal (coronal) — vista lateral</text><text x="450" y="390" font-size="12">divide em anterior (frente) e posterior (trás)</text>
+<text x="750" y="372" font-size="15" font-weight="700" fill="#27ae60">Transversal (horizontal)</text><text x="750" y="390" font-size="12">divide em superior e inferior</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="300" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Atendimento à pessoa em situação de violência sexual — fluxo resumido</text>
+<g text-anchor="middle" font-size="12" fill="#222">
+<rect x="15" y="55" width="160" height="125" rx="10" fill="#efe3f5" stroke="#8e44ad" stroke-width="2"/><text x="95" y="80" font-size="14" font-weight="700" fill="#5b2c6f">1. Acolhimento</text><text x="95" y="102">escuta respeitosa,</text><text x="95" y="118">privacidade, sem</text><text x="95" y="134">julgamento, sem</text><text x="95" y="150">repetir o relato à toa</text>
+<rect x="195" y="55" width="160" height="125" rx="10" fill="#e8f5e1" stroke="#27ae60" stroke-width="2"/><text x="275" y="80" font-size="14" font-weight="700" fill="#1e7a45">2. Saúde</text><text x="275" y="102">tratamento de lesões,</text><text x="275" y="118">profilaxias (HIV, IST,</text><text x="275" y="134">hepatite), contracepção</text><text x="275" y="150">de emergência — URGENTE</text>
+<rect x="375" y="55" width="160" height="125" rx="10" fill="#e3eef8" stroke="#2e86c1" stroke-width="2"/><text x="455" y="80" font-size="14" font-weight="700" fill="#1f5f8b">3. Vestígios</text><text x="455" y="102">coleta com</text><text x="455" y="118">consentimento,</text><text x="455" y="134">cadeia de custódia</text><text x="455" y="150">(ideal até 72 h)</text>
+<rect x="555" y="55" width="160" height="125" rx="10" fill="#fdf2e0" stroke="#b9770e" stroke-width="2"/><text x="635" y="80" font-size="14" font-weight="700" fill="#7a4f0a">4. Perícia</text><text x="635" y="102">exame sexológico</text><text x="635" y="118">e de lesões</text><text x="635" y="134">extragenitais;</text><text x="635" y="150">registro e fotos</text>
+<rect x="735" y="55" width="150" height="125" rx="10" fill="#fde3e1" stroke="#c0392b" stroke-width="2"/><text x="810" y="80" font-size="14" font-weight="700" fill="#7a1f1f">5. Rede</text><text x="810" y="102">psicologia, assistência</text><text x="810" y="118">social, polícia e</text><text x="810" y="134">Justiça, conselho</text><text x="810" y="150">tutelar (crianças)</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="177" y1="118" x2="191" y2="118"/><line x1="357" y1="118" x2="371" y2="118"/><line x1="537" y1="118" x2="551" y2="118"/><line x1="717" y1="118" x2="731" y2="118"/></g>
+<rect x="15" y="200" width="870" height="85" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<g font-size="12" fill="#333"><text x="30" y="223">• A saúde vem primeiro: profilaxias têm prazo (em geral até 72 h). Não é obrigatório registrar ocorrência para ser atendida (Lei 12.845/2013).</text>
+<text x="30" y="245">• Os serviços de saúde podem colher os vestígios e guardá-los com cadeia de custódia (Decreto 7.958/2013).</text>
+<text x="30" y="267">• <tspan font-weight="700">Exame sem lesões NÃO exclui violência sexual</tspan> — é o resultado mais comum.</text></g>
+</svg>

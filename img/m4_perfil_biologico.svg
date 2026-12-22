@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="330" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Do osso à identificação: o caminho da Antropologia Forense</text>
+<g text-anchor="middle" fill="#222" font-size="12">
+<rect x="15" y="60" width="150" height="90" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="90" y="85" font-weight="700" font-size="13" fill="#7a1f1f">1. É osso?</text><text x="90" y="105">É humano?</text><text x="90" y="123">Quantos indivíduos?</text><text x="90" y="141">É recente (forense)?</text>
+<rect x="195" y="45" width="240" height="190" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="315" y="68" font-weight="700" font-size="13" fill="#7a1f1f">2. Perfil biológico</text>
+<rect x="210" y="80" width="100" height="65" rx="6" fill="#e3eef8"/><text x="260" y="108" font-weight="700">Sexo</text><text x="260" y="126">pelve, crânio</text>
+<rect x="320" y="80" width="100" height="65" rx="6" fill="#e3eef8"/><text x="370" y="108" font-weight="700">Idade</text><text x="370" y="126">dentes, epífises</text>
+<rect x="210" y="155" width="100" height="65" rx="6" fill="#e3eef8"/><text x="260" y="183" font-weight="700">Estatura</text><text x="260" y="201">ossos longos</text>
+<rect x="320" y="155" width="100" height="65" rx="6" fill="#fdf2e0"/><text x="370" y="183" font-weight="700">Ancestralidade</text><text x="370" y="201">⚠ muito limitada</text>
+<rect x="465" y="60" width="180" height="90" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="555" y="85" font-weight="700" font-size="13" fill="#7a1f1f">3. Individualizantes</text><text x="555" y="105">fraturas consolidadas,</text><text x="555" y="123">próteses, doenças,</text><text x="555" y="141">tratamentos dentários</text>
+<rect x="675" y="60" width="210" height="90" rx="8" fill="#7a1f1f"/><text x="780" y="85" font-weight="700" font-size="13" fill="#fff">4. Identificação</text><text x="780" y="105" fill="#fff">comparação com dados</text><text x="780" y="123" fill="#fff">ante mortem (AM × PM):</text><text x="780" y="141" fill="#fff">DNA, dentes, digitais</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="167" y1="105" x2="191" y2="105"/><line x1="437" y1="105" x2="461" y2="105"/><line x1="647" y1="105" x2="671" y2="105"/></g>
+<rect x="465" y="175" width="420" height="60" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="478" y="199" font-size="12" fill="#333">O perfil biológico <tspan font-weight="700">reduz a lista</tspan> de desaparecidos possíveis; quem</text>
+<text x="478" y="219" font-size="12" fill="#333"><tspan font-weight="700">confirma</tspan> a identidade são os métodos primários (DNA, odontologia, digitais).</text>
+<text x="450" y="275" text-anchor="middle" font-size="12" fill="#333">Em paralelo: análise de <tspan font-weight="700">traumas</tspan> (ante, peri ou post mortem) e de <tspan font-weight="700">alterações tafonômicas</tspan> (Bloco 10).</text>
+<text x="450" y="300" text-anchor="middle" font-size="12" fill="#7a1f1f">Sexo só se estima com segurança em adultos; idade é mais precisa em crianças e jovens.</text>
+</svg>

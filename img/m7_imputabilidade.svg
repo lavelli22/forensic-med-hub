@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="420" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Imputabilidade penal (CP art. 26) — critério biopsicológico</text>
+<g text-anchor="middle" font-size="12" fill="#222">
+<rect x="250" y="45" width="400" height="58" rx="10" fill="#e3eef8" stroke="#2e86c1" stroke-width="2"/><text x="450" y="68" font-weight="700" font-size="13" fill="#1f5f8b">1. Critério BIOLÓGICO</text><text x="450" y="88">Há doença mental ou desenvolvimento mental incompleto ou retardado?</text>
+<rect x="250" y="130" width="400" height="74" rx="10" fill="#fdf2e0" stroke="#b9770e" stroke-width="2"/><text x="450" y="153" font-weight="700" font-size="13" fill="#7a4f0a">2. Critério PSICOLÓGICO — ao tempo do fato</text><text x="450" y="173">a pessoa era capaz de ENTENDER o caráter ilícito</text><text x="450" y="191">e de DETERMINAR-SE de acordo com esse entendimento?</text>
+<rect x="20" y="250" width="270" height="110" rx="10" fill="#fde3e1" stroke="#c0392b" stroke-width="2"/><text x="155" y="275" font-weight="700" font-size="14" fill="#7a1f1f">INIMPUTÁVEL</text><text x="155" y="295">inteiramente incapaz</text><text x="155" y="318">isento de pena → absolvição</text><text x="155" y="334">imprópria + medida de segurança</text><text x="155" y="350" font-size="11" fill="#555">(CP art. 26, caput; arts. 96–98)</text>
+<rect x="315" y="250" width="270" height="110" rx="10" fill="#fdf6e3" stroke="#d4a017" stroke-width="2"/><text x="450" y="275" font-weight="700" font-size="14" fill="#7a4f0a">SEMI-IMPUTÁVEL</text><text x="450" y="295">não inteiramente capaz</text><text x="450" y="318">pena reduzida de 1/3 a 2/3</text><text x="450" y="334">ou medida de segurança</text><text x="450" y="350" font-size="11" fill="#555">(CP art. 26, parágrafo único; art. 98)</text>
+<rect x="610" y="250" width="270" height="110" rx="10" fill="#e8f5e1" stroke="#27ae60" stroke-width="2"/><text x="745" y="275" font-weight="700" font-size="14" fill="#1e7a45">IMPUTÁVEL</text><text x="745" y="295">capacidade preservada</text><text x="745" y="318">responde normalmente</text><text x="745" y="334">(doença sem efeito no fato</text><text x="745" y="350">também cai aqui)</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" fill="none" marker-end="url(#s)"><line x1="450" y1="104" x2="450" y2="126"/><path d="M330 205 L170 246"/><line x1="450" y1="205" x2="450" y2="246"/><path d="M570 205 L730 246"/></g>
+<text x="450" y="390" text-anchor="middle" font-size="12" fill="#333">O perito responde às perguntas 1 e 2 (técnicas). Quem DECIDE a imputabilidade é o juiz.</text>
+<text x="450" y="408" text-anchor="middle" font-size="12" fill="#7a1f1f">Menores de 18 anos: inimputáveis por critério etário (CP art. 27). Emoção e paixão não excluem (art. 28).</text>
+</svg>

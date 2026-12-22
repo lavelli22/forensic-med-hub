@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Segoe UI, Arial, sans-serif">
+<rect width="760" height="500" fill="#faf6f6"/>
+<text x="380" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Principais incisões da necropsia (vista anterior)</text>
+<!-- figura A: incisão em Y -->
+<g transform="translate(190,40)">
+<circle cx="0" cy="60" r="34" fill="#f1d9c9" stroke="#b08b78"/><rect x="-12" y="92" width="24" height="16" fill="#f1d9c9"/>
+<path d="M-72 112 Q-78 104 -58 104 L58 104 Q78 104 72 112 L64 300 Q58 335 0 338 Q-58 335 -64 300Z" fill="#f1d9c9" stroke="#b08b78"/>
+<rect x="-100" y="110" width="26" height="170" rx="12" fill="#f1d9c9" stroke="#b08b78"/><rect x="74" y="110" width="26" height="170" rx="12" fill="#f1d9c9" stroke="#b08b78"/>
+<rect x="-50" y="336" width="40" height="100" rx="14" fill="#f1d9c9" stroke="#b08b78"/><rect x="10" y="336" width="40" height="100" rx="14" fill="#f1d9c9" stroke="#b08b78"/>
+<g stroke="#c0392b" stroke-width="3.5" stroke-dasharray="8 4" fill="none"><path d="M-62 112 L0 168"/><path d="M62 112 L0 168"/><path d="M0 168 L0 325"/><path d="M-34 60 Q0 6 34 60"/></g>
+<text x="0" y="465" text-anchor="middle" font-size="15" font-weight="700" fill="#222">A) Incisão em "Y"</text>
+<text x="0" y="484" text-anchor="middle" font-size="12" fill="#555">ombros → esterno → púbis (preserva o pescoço)</text>
+</g>
+<!-- figura B: incisão em I -->
+<g transform="translate(560,40)">
+<circle cx="0" cy="60" r="34" fill="#f1d9c9" stroke="#b08b78"/><rect x="-12" y="92" width="24" height="16" fill="#f1d9c9"/>
+<path d="M-72 112 Q-78 104 -58 104 L58 104 Q78 104 72 112 L64 300 Q58 335 0 338 Q-58 335 -64 300Z" fill="#f1d9c9" stroke="#b08b78"/>
+<rect x="-100" y="110" width="26" height="170" rx="12" fill="#f1d9c9" stroke="#b08b78"/><rect x="74" y="110" width="26" height="170" rx="12" fill="#f1d9c9" stroke="#b08b78"/>
+<rect x="-50" y="336" width="40" height="100" rx="14" fill="#f1d9c9" stroke="#b08b78"/><rect x="10" y="336" width="40" height="100" rx="14" fill="#f1d9c9" stroke="#b08b78"/>
+<g stroke="#c0392b" stroke-width="3.5" stroke-dasharray="8 4" fill="none"><path d="M0 92 L0 325"/><path d="M-34 60 Q0 6 34 60"/></g>
+<text x="0" y="465" text-anchor="middle" font-size="15" font-weight="700" fill="#222">B) Incisão mento-pubiana ("I")</text>
+<text x="0" y="484" text-anchor="middle" font-size="12" fill="#555">queixo → púbis, em linha reta</text>
+</g>
+<g font-size="12" fill="#333"><line x1="225" y1="72" x2="300" y2="60" stroke="#555"/><text x="305" y="56">Incisão bimastóidea:</text><text x="305" y="72">de uma orelha à outra pelo alto</text><text x="305" y="88">da cabeça; o couro cabeludo é</text><text x="305" y="104">rebatido e o crânio serrado.</text></g>
+</svg>

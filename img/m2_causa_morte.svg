@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="250" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Causa × mecanismo × circunstância da morte</text>
+<g text-anchor="middle" fill="#222">
+<rect x="20" y="50" width="260" height="130" rx="10" fill="#fff" stroke="#7a1f1f" stroke-width="2"/>
+<text x="150" y="78" font-size="16" font-weight="700" fill="#7a1f1f">CAUSA</text><text x="150" y="100" font-size="12">lesão ou doença que iniciou</text><text x="150" y="116" font-size="12">a cadeia de eventos</text><text x="150" y="150" font-size="12" font-style="italic">Ex.: ferida perfuroincisa</text><text x="150" y="166" font-size="12" font-style="italic">no coração</text>
+<rect x="320" y="50" width="260" height="130" rx="10" fill="#fff" stroke="#7a1f1f" stroke-width="2"/>
+<text x="450" y="78" font-size="16" font-weight="700" fill="#7a1f1f">MECANISMO</text><text x="450" y="100" font-size="12">alteração fisiológica que</text><text x="450" y="116" font-size="12">levou à parada da vida</text><text x="450" y="150" font-size="12" font-style="italic">Ex.: hemorragia →</text><text x="450" y="166" font-size="12" font-style="italic">choque hemorrágico</text>
+<rect x="620" y="50" width="260" height="130" rx="10" fill="#fdf6e3" stroke="#d4a017" stroke-width="2"/>
+<text x="750" y="78" font-size="16" font-weight="700" fill="#7a4f0a">CIRCUNSTÂNCIA</text><text x="750" y="100" font-size="12">(modo / causa jurídica)</text><text x="750" y="132" font-size="12">homicídio · suicídio ·</text><text x="750" y="150" font-size="12">acidente · natural ·</text><text x="750" y="168" font-size="12">indeterminada</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="282" y1="115" x2="316" y2="115"/><line x1="582" y1="115" x2="616" y2="115"/></g>
+<text x="450" y="212" text-anchor="middle" font-size="12" fill="#333">O legista determina a causa e o mecanismo. A circunstância jurídica é concluída pela investigação,</text>
+<text x="450" y="230" text-anchor="middle" font-size="12" fill="#333">com a perícia indicando o que é compatível (ex.: lesões de hesitação sugerem suicídio; lesões de defesa sugerem agressão).</text>
+</svg>

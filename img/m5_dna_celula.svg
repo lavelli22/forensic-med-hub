@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="360" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Onde está o DNA: nuclear × mitocondrial</text>
+<ellipse cx="230" cy="190" rx="200" ry="135" fill="#fde9e4" stroke="#c97a7a" stroke-width="2"/>
+<circle cx="200" cy="185" r="62" fill="#d6e4f5" stroke="#2e86c1" stroke-width="2"/>
+<path d="M165 160 Q185 175 165 190 Q145 205 165 220 M180 155 Q200 170 180 185 Q160 200 180 215 M215 160 Q235 175 215 190 Q195 205 215 220 M232 158 Q252 173 232 188" fill="none" stroke="#2e4a8c" stroke-width="2"/>
+<g fill="#f6d28c" stroke="#b9770e" stroke-width="1.5">
+<ellipse cx="330" cy="130" rx="26" ry="13" transform="rotate(20 330 130)"/><ellipse cx="350" cy="230" rx="26" ry="13" transform="rotate(-25 350 230)"/><ellipse cx="110" cy="270" rx="26" ry="13" transform="rotate(10 110 270)"/><ellipse cx="90" cy="130" rx="26" ry="13" transform="rotate(-30 90 130)"/><ellipse cx="280" cy="290" rx="26" ry="13"/></g>
+<g fill="none" stroke="#b9770e"><circle cx="330" cy="130" r="5"/><circle cx="350" cy="230" r="5"/><circle cx="110" cy="270" r="5"/><circle cx="90" cy="130" r="5"/><circle cx="280" cy="290" r="5"/></g>
+<text x="200" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#2e4a8c">núcleo</text>
+<text x="370" y="110" font-size="13" font-weight="700" fill="#7a4f0a">mitocôndrias</text>
+<g font-size="13" fill="#222">
+<rect x="470" y="55" width="410" height="135" rx="10" fill="#e3eef8" stroke="#2e86c1"/>
+<text x="485" y="80" font-size="15" font-weight="700" fill="#1f5f8b">DNA nuclear</text>
+<text x="485" y="104">• 1 cópia de cada cromossomo do pai e 1 da mãe</text>
+<text x="485" y="125">• altíssimo poder de individualização (STR)</text>
+<text x="485" y="146">• precisa de células com núcleo (bulbo do cabelo, sangue...)</text>
+<text x="485" y="167">• gêmeos idênticos têm o mesmo perfil</text>
+<rect x="470" y="205" width="410" height="135" rx="10" fill="#fdf2e0" stroke="#b9770e"/>
+<text x="485" y="230" font-size="15" font-weight="700" fill="#7a4f0a">DNA mitocondrial (mtDNA)</text>
+<text x="485" y="254">• herdado <tspan font-weight="700">só da mãe</tspan> (igual em toda a linha materna)</text>
+<text x="485" y="275">• centenas a milhares de cópias por célula</text>
+<text x="485" y="296">• útil em ossos antigos, dentes, cabelo sem bulbo</text>
+<text x="485" y="317">• menor poder de individualização</text>
+</g>
+</svg>

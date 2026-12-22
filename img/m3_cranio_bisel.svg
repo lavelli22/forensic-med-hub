@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#c0392b"/></marker></defs>
+<rect width="900" height="330" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Sinal do funil (cone) de Bonnet — orifícios no crânio</text>
+<g transform="translate(110,0)">
+<text x="160" y="62" text-anchor="middle" font-size="14" font-weight="700" fill="#222">ENTRADA — bisel interno</text>
+<text x="-20" y="118" font-size="11" fill="#555">FORA</text><text x="-20" y="210" font-size="11" fill="#555">DENTRO</text>
+<path d="M20 100 L140 100 L105 180 L20 180Z M180 100 L300 100 L300 180 L215 180Z" fill="#e8dcc0" stroke="#8a7a5a"/>
+<path d="M20 125 L129 125 M190 125 L300 125 M20 155 L116 155 M204 155 L300 155" stroke="#b9a77d" stroke-dasharray="3 3"/>
+<line x1="160" y1="70" x2="160" y2="220" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="160" y="250" text-anchor="middle" font-size="12" fill="#333">orifício menor por fora e maior por dentro:</text>
+<text x="160" y="266" text-anchor="middle" font-size="12" fill="#333">o cone "abre" para dentro do crânio</text>
+</g>
+<g transform="translate(500,0)">
+<text x="160" y="62" text-anchor="middle" font-size="14" font-weight="700" fill="#222">SAÍDA — bisel externo</text>
+<text x="-20" y="118" font-size="11" fill="#555">DENTRO</text><text x="-20" y="210" font-size="11" fill="#555">FORA</text>
+<path d="M20 100 L140 100 L105 180 L20 180Z M180 100 L300 100 L300 180 L215 180Z" fill="#e8dcc0" stroke="#8a7a5a"/>
+<path d="M20 125 L129 125 M190 125 L300 125 M20 155 L116 155 M204 155 L300 155" stroke="#b9a77d" stroke-dasharray="3 3"/>
+<line x1="160" y1="70" x2="160" y2="220" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<text x="160" y="250" text-anchor="middle" font-size="12" fill="#333">o cone "abre" para fora do crânio,</text>
+<text x="160" y="266" text-anchor="middle" font-size="12" fill="#333">no sentido em que o projétil seguia</text>
+</g>
+<rect x="60" y="282" width="780" height="36" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="305" text-anchor="middle" font-size="13" fill="#333">Regra: o cone sempre se abre <tspan font-weight="700">no sentido do deslocamento</tspan> do projétil — útil mesmo em ossadas.</text>
+</svg>

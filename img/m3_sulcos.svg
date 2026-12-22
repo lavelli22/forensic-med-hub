@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Arial, sans-serif">
+<defs><g id="pesc"><path d="M-60 0 Q-60 -40 0 -45 Q60 -40 60 0 L55 150 L-55 150Z" fill="#f1d9c9" stroke="#b08b78"/><path d="M-60 0 Q0 30 60 0" fill="none" stroke="#b08b78"/><ellipse cx="0" cy="75" rx="12" ry="16" fill="#e8c6b3" stroke="#c9a28e"/></g></defs>
+<rect width="900" height="380" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Marcas no pescoço: enforcamento × estrangulamento × esganadura</text>
+<text x="450" y="48" text-anchor="middle" font-size="12" fill="#555">(pescoço visto de frente; a saliência central é a cartilagem tireoide — "pomo de Adão")</text>
+<g transform="translate(150,110)"><use href="#pesc"/><path d="M-57 75 Q-20 45 0 40 Q20 35 45 -5" fill="none" stroke="#7a3b2e" stroke-width="7"/><path d="M45 -5 L60 -30" stroke="#7a3b2e" stroke-width="2" stroke-dasharray="3 3"/></g>
+<g transform="translate(450,110)"><use href="#pesc"/><path d="M-57 105 Q0 115 57 105" fill="none" stroke="#7a3b2e" stroke-width="6"/></g>
+<g transform="translate(750,110)"><use href="#pesc"/>
+<g fill="#8e44ad" opacity=".55"><ellipse cx="-38" cy="70" rx="9" ry="12"/><ellipse cx="-30" cy="100" rx="9" ry="12"/><ellipse cx="40" cy="62" rx="9" ry="12"/><ellipse cx="44" cy="92" rx="9" ry="12"/><ellipse cx="34" cy="120" rx="9" ry="12"/></g>
+<g fill="none" stroke="#a5281b" stroke-width="2"><path d="M-30 58 q6 -6 12 0"/><path d="M28 50 q6 -6 12 0"/><path d="M-18 112 q6 -6 12 0"/></g></g>
+<g text-anchor="middle" fill="#222">
+<text x="150" y="292" font-size="15" font-weight="700">Enforcamento</text><text x="150" y="310" font-size="12">sulco OBLÍQUO, sobe em direção ao nó,</text><text x="150" y="326" font-size="12">interrompido no nó, acima da tireoide</text><text x="150" y="346" font-size="12" font-style="italic">força = peso do próprio corpo</text>
+<text x="450" y="292" font-size="15" font-weight="700">Estrangulamento</text><text x="450" y="310" font-size="12">sulco HORIZONTAL, contínuo, profundidade</text><text x="450" y="326" font-size="12">uniforme, na altura ou abaixo da tireoide</text><text x="450" y="346" font-size="12" font-style="italic">força = de outra pessoa / mecanismo</text>
+<text x="750" y="292" font-size="15" font-weight="700">Esganadura</text><text x="750" y="310" font-size="12">SEM sulco: equimoses ovais (dedos) e</text><text x="750" y="326" font-size="12">escoriações em meia-lua (unhas)</text><text x="750" y="346" font-size="12" font-style="italic">força = as mãos do agressor</text>
+</g>
+</svg>

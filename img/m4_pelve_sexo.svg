@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="430" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Pelve: diferenças entre o padrão masculino e o feminino (vista anterior, esquema)</text>
+<g transform="translate(225,190)">
+<path d="M-115 0 Q-140 -70 -95 -105 Q-45 -118 -25 -75 L25 -75 Q45 -118 95 -105 Q140 -70 115 0 Q100 55 55 95 L28 150 L0 102 L-28 150 L-55 95 Q-100 55 -115 0Z" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="2"/>
+<path d="M0 -55 Q-48 -68 -55 -5 Q-50 48 0 68 Q50 48 55 -5 Q48 -68 0 -55Z" fill="#faf6f6" stroke="#8a7a5a"/>
+<ellipse cx="-48" cy="112" rx="13" ry="20" fill="#faf6f6" stroke="#8a7a5a"/><ellipse cx="48" cy="112" rx="13" ry="20" fill="#faf6f6" stroke="#8a7a5a"/>
+<path d="M-20 140 L0 102 L20 140" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+<text x="0" y="-130" text-anchor="middle" font-size="15" font-weight="700" fill="#2e4a8c">MASCULINO</text>
+</g>
+<g transform="translate(665,190)">
+<path d="M-150 -5 Q-170 -70 -115 -100 Q-55 -112 -30 -72 L30 -72 Q55 -112 115 -100 Q170 -70 150 -5 Q130 50 75 88 L62 140 L0 112 L-62 140 L-75 88 Q-130 50 -150 -5Z" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="2"/>
+<ellipse cx="0" cy="5" rx="78" ry="55" fill="#faf6f6" stroke="#8a7a5a"/>
+<path d="M-62 98 L-38 98 L-48 130Z" fill="#faf6f6" stroke="#8a7a5a"/><path d="M62 98 L38 98 L48 130Z" fill="#faf6f6" stroke="#8a7a5a"/>
+<path d="M-55 136 L0 112 L55 136" fill="none" stroke="#c0392b" stroke-width="2.5"/>
+<text x="0" y="-130" text-anchor="middle" font-size="15" font-weight="700" fill="#a83279">FEMININO</text>
+</g>
+<g font-size="12" fill="#222" text-anchor="middle">
+<text x="225" y="365">abertura superior estreita, em "coração"</text><text x="225" y="383">ângulo subpúbico agudo (≈ 60–70°)</text><text x="225" y="401">forame obturado oval · ossos mais robustos</text>
+<text x="665" y="365">abertura superior ampla e arredondada/oval</text><text x="665" y="383">ângulo subpúbico aberto (≥ 90°)</text><text x="665" y="401">forame obturado triangular · asas mais abertas</text>
+</g>
+<text x="450" y="422" text-anchor="middle" font-size="11" fill="#7a1f1f">Em vermelho: ângulo subpúbico. A pelve é o osso mais confiável para estimar o sexo — mas só em adultos.</text>
+</svg>

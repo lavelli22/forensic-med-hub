@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="400" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Crânio em vista lateral: traços usados na estimativa do sexo (esquema)</text>
+<g transform="translate(40,40)">
+<ellipse cx="200" cy="120" rx="125" ry="88" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="2"/>
+<path d="M88 120 L72 175 L84 220 L120 240 L190 240 L200 200 L150 150Z" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="2"/>
+<path d="M100 232 L98 272 L112 282 L182 268 L200 214" fill="#e8dcc0" stroke="#8a7a5a" stroke-width="2"/>
+<circle cx="112" cy="150" r="19" fill="#faf6f6" stroke="#8a7a5a"/>
+<circle cx="82" cy="118" r="13" fill="#d8c79e" stroke="#8a7a5a"/>
+<ellipse cx="248" cy="210" rx="11" ry="22" fill="#d8c79e" stroke="#8a7a5a"/>
+<path d="M318 140 L338 150 L318 162Z" fill="#d8c79e" stroke="#8a7a5a"/>
+<g fill="#7a1f1f" font-size="13" font-weight="700"><circle cx="82" cy="118" r="3"/><circle cx="248" cy="210" r="3"/><circle cx="330" cy="151" r="3"/><circle cx="104" cy="278" r="3"/><circle cx="105" cy="132" r="3"/>
+<text x="20" y="100">1</text><text x="262" y="245">2</text><text x="345" y="148">3</text><text x="80" y="300">4</text><text x="120" y="122">5</text></g>
+</g>
+<g font-size="13" fill="#222">
+<text x="430" y="80" font-weight="700" font-size="14">Traço</text><text x="610" y="80" font-weight="700" font-size="14" fill="#2e4a8c">Masculino</text><text x="750" y="80" font-weight="700" font-size="14" fill="#a83279">Feminino</text>
+<line x1="425" y1="88" x2="885" y2="88" stroke="#7a1f1f"/>
+<text x="430" y="115">1. Glabela / arcos supraciliares</text><text x="610" y="115">proeminentes</text><text x="750" y="115">lisos, pouco salientes</text>
+<text x="430" y="150">2. Processo mastoide</text><text x="610" y="150">grande, largo</text><text x="750" y="150">pequeno</text>
+<text x="430" y="185">3. Protuberância occipital</text><text x="610" y="185">saliente ("gancho")</text><text x="750" y="185">discreta</text>
+<text x="430" y="220">4. Mento (queixo)</text><text x="610" y="220">quadrado, largo</text><text x="750" y="220">arredondado, pontudo</text>
+<text x="430" y="255">5. Margem supraorbital</text><text x="610" y="255">romba, arredondada</text><text x="750" y="255">fina, cortante</text>
+<text x="430" y="290">Fronte</text><text x="610" y="290">inclinada para trás</text><text x="750" y="290">mais vertical</text>
+</g>
+<rect x="425" y="315" width="460" height="70" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="438" y="340" font-size="12" fill="#333">Cada traço é pontuado numa escala (ex.: 1 = muito feminino a</text>
+<text x="438" y="358" font-size="12" fill="#333">5 = muito masculino). Há sobreposição entre os sexos: o resultado</text>
+<text x="438" y="376" font-size="12" fill="#333">é uma probabilidade, e varia conforme a população.</text>
+</svg>

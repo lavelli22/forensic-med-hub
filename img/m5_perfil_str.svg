@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="400" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Comparação de perfis genéticos (STR) — exemplo didático com 4 marcadores</text>
+<g font-size="13" fill="#222">
+<text x="40" y="70" font-weight="700">Marcador (locus)</text><text x="230" y="70" font-weight="700" fill="#7a1f1f">Vestígio (sêmen)</text><text x="420" y="70" font-weight="700" fill="#2e4a8c">Suspeito A</text><text x="590" y="70" font-weight="700" fill="#2e4a8c">Suspeito B</text><text x="760" y="70" font-weight="700" fill="#555">Vítima</text>
+<line x1="30" y1="80" x2="870" y2="80" stroke="#7a1f1f"/>
+<text x="40" y="110">D8S1179</text><text x="250" y="110">12 , 14</text><text x="430" y="110">12 , 14</text><text x="600" y="110">13 , 14</text><text x="770" y="110">10 , 13</text>
+<text x="40" y="145">D21S11</text><text x="250" y="145">29 , 30</text><text x="430" y="145">29 , 30</text><text x="600" y="145">28 , 30</text><text x="770" y="145">30 , 31</text>
+<text x="40" y="180">TH01</text><text x="250" y="180">6 , 9.3</text><text x="430" y="180">6 , 9.3</text><text x="600" y="180">7 , 9.3</text><text x="770" y="180">8 , 9</text>
+<text x="40" y="215">Amelogenina (sexo)</text><text x="250" y="215">X , Y</text><text x="430" y="215">X , Y</text><text x="600" y="215">X , Y</text><text x="770" y="215">X , X</text>
+<line x1="30" y1="230" x2="870" y2="230" stroke="#ccc"/>
+<text x="230" y="258" font-weight="700">—</text><text x="420" y="258" font-weight="700" fill="#27ae60">✔ coincide</text><text x="590" y="258" font-weight="700" fill="#c0392b">✘ EXCLUÍDO</text><text x="760" y="258" font-size="12">referência (descarta</text><text x="760" y="274" font-size="12">mistura com a vítima)</text>
+</g>
+<g font-size="11" fill="#555"><text x="40" y="287">cada marcador tem 2 números: 1 herdado do pai, 1 da mãe (número de repetições)</text></g>
+<rect x="30" y="295" width="840" height="92" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<g font-size="13" fill="#333"><text x="45" y="320">• <tspan font-weight="700">Exclusão</tspan> (B): basta uma diferença confiável → conclusão forte.</text>
+<text x="45" y="343">• <tspan font-weight="700">Coincidência</tspan> (A): exige estatística — com os ~20 marcadores reais, a chance de outra pessoa sem</text>
+<text x="45" y="363">  parentesco ter o mesmo perfil costuma ser de 1 em bilhões ou menos (razão de verossimilhança).</text>
+<text x="45" y="381" font-size="12" fill="#7a1f1f">DNA mostra DE QUEM provavelmente é o material — não QUANDO nem COMO ele chegou ali.</text></g>
+</svg>

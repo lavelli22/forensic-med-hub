@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<linearGradient id="frio" x1="0" x2="1"><stop offset="0" stop-color="#d9534f"/><stop offset="1" stop-color="#5b8fd1"/></linearGradient>
+<linearGradient id="rig" x1="0" x2="1"><stop offset="0" stop-color="#f0c27b"/><stop offset="1" stop-color="#b9770e"/></linearGradient>
+<linearGradient id="rig2" x1="0" x2="1"><stop offset="0" stop-color="#b9770e"/><stop offset="1" stop-color="#f6e3c2"/></linearGradient>
+</defs>
+<rect width="900" height="400" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Linha do tempo dos fenômenos cadavéricos (médias didáticas, em horas após a morte)</text>
+<!-- eixo: x = 200 + h*13.75 -->
+<g font-size="12" fill="#555" text-anchor="middle">
+<line x1="200" y1="320" x2="860" y2="320" stroke="#555"/>
+<g stroke="#ccc"><line x1="200" y1="55" x2="200" y2="320"/><line x1="282.5" y1="55" x2="282.5" y2="320"/><line x1="365" y1="55" x2="365" y2="320"/><line x1="447.5" y1="55" x2="447.5" y2="320"/><line x1="530" y1="55" x2="530" y2="320"/><line x1="612.5" y1="55" x2="612.5" y2="320"/><line x1="695" y1="55" x2="695" y2="320"/><line x1="777.5" y1="55" x2="777.5" y2="320"/><line x1="860" y1="55" x2="860" y2="320"/></g>
+<text x="200" y="338">0 h</text><text x="282.5" y="338">6</text><text x="365" y="338">12</text><text x="447.5" y="338">18</text><text x="530" y="338">24</text><text x="612.5" y="338">30</text><text x="695" y="338">36</text><text x="777.5" y="338">42</text><text x="860" y="338">48 h</text>
+</g>
+<g font-size="14" font-weight="700" fill="#222">
+<text x="20" y="90">Resfriamento</text><text x="20" y="150">Livores</text><text x="20" y="210">Rigidez</text><text x="20" y="270">Mancha verde</text>
+</g>
+<rect x="200" y="72" width="330" height="26" fill="url(#frio)"/><text x="540" y="90" font-size="12" fill="#333">equilíbrio com o ambiente ≈ 18–24 h</text>
+<rect x="207" y="132" width="34" height="26" fill="#d7b5e6"/><rect x="241" y="132" width="69" height="26" fill="#a569bd"/><rect x="310" y="132" width="550" height="26" fill="#6c3483"/>
+<text x="210" y="125" font-size="11" fill="#333">surgem</text><text x="248" y="125" font-size="11" fill="#333">mudam se virar o corpo</text><text x="400" y="150" font-size="12" fill="#fff" font-weight="700">fixos (≈ 8–12 h em diante)</text>
+<rect x="214" y="192" width="96" height="26" fill="url(#rig)"/><rect x="310" y="192" width="220" height="26" fill="#b9770e"/><rect x="530" y="192" width="165" height="26" fill="url(#rig2)"/>
+<text x="220" y="185" font-size="11" fill="#333">instala-se (1–2 h → 6–8 h)</text><text x="360" y="210" font-size="12" fill="#fff" font-weight="700">generalizada / máxima</text><text x="545" y="185" font-size="11" fill="#333">desfaz-se (≈ 24–36 h)</text>
+<rect x="447.5" y="252" width="412.5" height="26" fill="#5f8a3a"/><text x="460" y="270" font-size="12" fill="#fff" font-weight="700">fossa ilíaca direita a partir de ≈ 18–24 h</text>
+<text x="450" y="368" text-anchor="middle" font-size="12" fill="#7a1f1f">⚠ Calor, umidade, obesidade, roupas, febre e causa da morte aceleram ou retardam tudo. No clima brasileiro costuma ser mais rápido.</text>
+<text x="450" y="386" text-anchor="middle" font-size="12" fill="#7a1f1f">Nunca estime o tempo de morte com um fenômeno só — o resultado é sempre um intervalo.</text>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="330" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Banco Nacional de Perfis Genéticos: como surgem as "coincidências"</text>
+<g text-anchor="middle" font-size="12" fill="#222">
+<rect x="20" y="55" width="230" height="58" rx="8" fill="#fde3e1" stroke="#c0392b"/><text x="135" y="78" font-weight="700">Vestígios de crimes</text><text x="135" y="96">sem autoria conhecida</text>
+<rect x="20" y="128" width="230" height="58" rx="8" fill="#e3eef8" stroke="#2e86c1"/><text x="135" y="151" font-weight="700">Condenados / identificados</text><text x="135" y="169">criminalmente (Lei 12.654/2012)</text>
+<rect x="20" y="201" width="230" height="58" rx="8" fill="#e8f5e1" stroke="#27ae60"/><text x="135" y="224" font-weight="700">Restos não identificados</text><text x="135" y="242">e familiares de desaparecidos</text>
+<rect x="340" y="110" width="220" height="95" rx="12" fill="#7a1f1f"/><text x="450" y="145" font-weight="700" font-size="14" fill="#fff">Banco de perfis</text><text x="450" y="165" fill="#fff">comparação automática</text><text x="450" y="183" fill="#fff">(RIBPG / BNPG)</text>
+<rect x="650" y="55" width="230" height="58" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="765" y="78" font-weight="700">Vestígio × vestígio</text><text x="765" y="96">crimes em série ligados</text>
+<rect x="650" y="128" width="230" height="58" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="765" y="151" font-weight="700">Vestígio × pessoa</text><text x="765" y="169">indica um suspeito</text>
+<rect x="650" y="201" width="230" height="58" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="765" y="224" font-weight="700">Restos × familiares</text><text x="765" y="242">identifica um desaparecido</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2" marker-end="url(#s)" fill="none"><path d="M252 84 L336 135"/><path d="M252 157 L336 157"/><path d="M252 230 L336 180"/><path d="M562 135 L646 84"/><path d="M562 157 L646 157"/><path d="M562 180 L646 230"/></g>
+<rect x="20" y="275" width="860" height="44" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="295" text-anchor="middle" font-size="12" fill="#333">A coincidência é uma <tspan font-weight="700">informação de investigação</tspan>: deve ser confirmada com nova coleta da pessoa e analisada com as demais provas.</text>
+<text x="450" y="311" text-anchor="middle" font-size="12" fill="#333">Os perfis usam regiões não codificantes e são sigilosos; não revelam traços físicos nem de comportamento (exceto o sexo).</text>
+</svg>

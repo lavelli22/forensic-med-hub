@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Segoe UI, Arial, sans-serif">
+<defs><radialGradient id="fum"><stop offset="0" stop-color="#3b3b3b" stop-opacity=".75"/><stop offset="1" stop-color="#3b3b3b" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="430" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Ferida de entrada de projétil — tiro a curta distância (esquema fora de escala)</text>
+<g transform="translate(210,225)">
+<circle r="165" fill="#f1d9c9"/>
+<circle r="150" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="1 11"/>
+<circle r="132" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="1 8"/>
+<circle r="114" fill="none" stroke="#222" stroke-width="3" stroke-dasharray="1 7"/>
+<circle r="98" fill="url(#fum)"/>
+<circle r="30" fill="#c97a7a"/>
+<circle r="23" fill="none" stroke="#1a1a1a" stroke-width="4"/>
+<circle r="18" fill="#1a0505"/>
+</g>
+<g font-size="13" fill="#222">
+<line x1="210" y1="225" x2="470" y2="90" stroke="#555"/><text x="478" y="88" font-weight="700">Orifício de entrada</text><text x="478" y="104">menor que o projétil, bordas invertidas (para dentro)</text>
+<line x1="236" y1="214" x2="470" y2="140" stroke="#555"/><text x="478" y="138" font-weight="700">Orla de escoriação (contusão)</text><text x="478" y="154">pele "arrancada" pelo projétil — presente em toda entrada</text>
+<line x1="231" y1="232" x2="470" y2="190" stroke="#555"/><text x="478" y="188" font-weight="700">Orla de enxugo</text><text x="478" y="204">o projétil "limpa" sujeira/lubrificante na borda</text>
+<line x1="290" y1="260" x2="470" y2="240" stroke="#555"/><text x="478" y="238" font-weight="700">Zona de esfumaçamento</text><text x="478" y="254">fuligem depositada — sai com lavagem</text>
+<line x1="330" y1="300" x2="470" y2="290" stroke="#555"/><text x="478" y="288" font-weight="700">Zona de tatuagem</text><text x="478" y="304">grãos de pólvora incrustados — NÃO sai com lavagem</text>
+</g>
+<rect x="470" y="330" width="410" height="85" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="482" y="352" font-size="13" font-weight="700" fill="#7a1f1f">Orlas = efeito do projétil (sempre). Zonas = efeito dos</text>
+<text x="482" y="370" font-size="13" font-weight="700" fill="#7a1f1f">resíduos do disparo (só a curta distância).</text>
+<text x="482" y="392" font-size="12" fill="#333">Longa distância: só orifício + orlas. Encostado: câmara de</text>
+<text x="482" y="408" font-size="12" fill="#333">mina de Hoffmann e marca da boca do cano (Werkgaertner).</text>
+</svg>

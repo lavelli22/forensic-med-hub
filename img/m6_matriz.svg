@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="360" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Matriz de hipóteses — exemplo: corpo ao pé de uma escada</text>
+<g font-size="12" fill="#222">
+<rect x="20" y="45" width="860" height="34" fill="#7a1f1f"/>
+<g fill="#fff" font-weight="700" font-size="13"><text x="30" y="67">Achado</text><text x="365" y="67">Queda acidental</text><text x="515" y="67">Mal súbito + queda</text><text x="675" y="67">Agressão + simulação</text></g>
+<g><rect x="20" y="79" width="860" height="36" fill="#fff"/><rect x="20" y="115" width="860" height="36" fill="#faf4f4"/><rect x="20" y="151" width="860" height="36" fill="#fff"/><rect x="20" y="187" width="860" height="36" fill="#faf4f4"/><rect x="20" y="223" width="860" height="36" fill="#fff"/></g>
+<text x="30" y="102">Lesões nas partes salientes de um só lado</text><text x="30" y="138">Lesões de defesa nos antebraços</text><text x="30" y="174">Lesões no couro cabeludo em vários planos</text><text x="30" y="210">Coronárias com obstrução grave</text><text x="30" y="246">Manchas de sangue longe da escada</text>
+<g font-size="16" font-weight="700" text-anchor="middle">
+<text x="420" y="103" fill="#27ae60">✔</text><text x="580" y="103" fill="#27ae60">✔</text><text x="745" y="103" fill="#e67e22">?</text>
+<text x="420" y="139" fill="#c0392b">✘</text><text x="580" y="139" fill="#c0392b">✘</text><text x="745" y="139" fill="#27ae60">✔</text>
+<text x="420" y="175" fill="#e67e22">?</text><text x="580" y="175" fill="#c0392b">✘</text><text x="745" y="175" fill="#27ae60">✔</text>
+<text x="420" y="211" fill="#555">—</text><text x="580" y="211" fill="#27ae60">✔</text><text x="745" y="211" fill="#555">—</text>
+<text x="420" y="247" fill="#c0392b">✘</text><text x="580" y="247" fill="#c0392b">✘</text><text x="745" y="247" fill="#27ae60">✔</text>
+</g>
+</g>
+<g font-size="12" fill="#333"><text x="30" y="285"><tspan fill="#27ae60" font-weight="700">✔</tspan> compatível · <tspan fill="#c0392b" font-weight="700">✘</tspan> contradiz · <tspan fill="#e67e22" font-weight="700">?</tspan> possível com explicação adicional · — não informa</text></g>
+<rect x="20" y="300" width="860" height="48" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="320" text-anchor="middle" font-size="12" fill="#333">Um único ✘ bem fundamentado pode derrubar uma hipótese; vários ✔ não a provam se outra hipótese também explica tudo.</text>
+<text x="450" y="338" text-anchor="middle" font-size="12" fill="#333">A matriz é uma ferramenta de trabalho do perito: obriga a olhar para todas as hipóteses ao mesmo tempo.</text>
+</svg>

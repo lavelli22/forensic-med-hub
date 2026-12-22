@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="330" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Identificação de vítimas de desastres (DVI — Interpol): as 4 fases</text>
+<g text-anchor="middle" font-size="12" fill="#222">
+<rect x="20" y="55" width="200" height="130" rx="10" fill="#fde3e1" stroke="#c0392b" stroke-width="2"/><text x="120" y="80" font-size="14" font-weight="700" fill="#7a1f1f">1. Local</text><text x="120" y="102">recuperar corpos e</text><text x="120" y="118">fragmentos com número</text><text x="120" y="134">único, mapa e fotos;</text><text x="120" y="150">objetos junto ao corpo</text>
+<rect x="240" y="55" width="200" height="130" rx="10" fill="#fdf2e0" stroke="#b9770e" stroke-width="2"/><text x="340" y="80" font-size="14" font-weight="700" fill="#7a4f0a">2. Post mortem</text><text x="340" y="102">necrotério: digitais,</text><text x="340" y="118">odontologia, DNA,</text><text x="340" y="134">sinais, próteses</text><text x="340" y="150">(formulário ROSA)</text>
+<rect x="460" y="55" width="200" height="130" rx="10" fill="#fdf6c8" stroke="#d4ac0d" stroke-width="2"/><text x="560" y="80" font-size="14" font-weight="700" fill="#7d6608">3. Ante mortem</text><text x="560" y="102">famílias: dados, fotos,</text><text x="560" y="118">prontuários, DNA de</text><text x="560" y="134">parentes, digitais</text><text x="560" y="150">(formulário AMARELO)</text>
+<rect x="680" y="55" width="200" height="130" rx="10" fill="#e8f5e1" stroke="#27ae60" stroke-width="2"/><text x="780" y="80" font-size="14" font-weight="700" fill="#1e7a45">4. Reconciliação</text><text x="780" y="102">comparação AM × PM</text><text x="780" y="118">por comissão; confirma</text><text x="780" y="134">por método primário</text><text x="780" y="150">e libera o corpo</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="222" y1="120" x2="236" y2="120"/><path d="M560 187 Q560 215 520 215 L380 215 Q340 215 340 190" fill="none"/><line x1="662" y1="120" x2="676" y2="120"/></g>
+<text x="450" y="210" text-anchor="middle" font-size="11" fill="#555">as fases 2 e 3 correm em paralelo</text>
+<rect x="20" y="235" width="860" height="80" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<g font-size="12" fill="#333"><text x="35" y="258">• <tspan font-weight="700">Desastre fechado</tspan> (lista conhecida, ex.: avião) × <tspan font-weight="700">aberto</tspan> (vítimas desconhecidas, ex.: enchente, rompimento de barragem).</text>
+<text x="35" y="280">• Métodos primários: digitais, odontologia, DNA. Reconhecimento visual por familiares NÃO é suficiente.</text>
+<text x="35" y="302">• Cada fragmento recebe número próprio; uma mesma pessoa pode ser identificada em vários fragmentos (DNA).</text></g>
+</svg>

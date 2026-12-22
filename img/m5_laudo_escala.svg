@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#c0392b"/><stop offset=".5" stop-color="#f1c40f"/><stop offset="1" stop-color="#27ae60"/></linearGradient>
+<marker id="s" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7a1f1f"/></marker></defs>
+<rect width="900" height="380" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Do fato à conclusão: as três camadas do laudo</text>
+<g text-anchor="middle" font-size="12" fill="#222">
+<rect x="20" y="50" width="260" height="120" rx="10" fill="#fff" stroke="#2e86c1" stroke-width="2"/><text x="150" y="75" font-size="15" font-weight="700" fill="#1f5f8b">DESCRIÇÃO</text><text x="150" y="96">o que foi VISTO e MEDIDO</text><text x="150" y="122" font-style="italic">"ferida de 1,0 cm, bordas</text><text x="150" y="138" font-style="italic">invertidas, orla escoriada de</text><text x="150" y="154" font-style="italic">0,2 cm, sem tatuagem"</text>
+<rect x="320" y="50" width="260" height="120" rx="10" fill="#fff" stroke="#b9770e" stroke-width="2"/><text x="450" y="75" font-size="15" font-weight="700" fill="#7a4f0a">DISCUSSÃO</text><text x="450" y="96">o que os achados SIGNIFICAM</text><text x="450" y="122" font-style="italic">"características de entrada de</text><text x="450" y="138" font-style="italic">projétil; ausência de resíduos na</text><text x="450" y="154" font-style="italic">pele (examinar a roupa)"</text>
+<rect x="620" y="50" width="260" height="120" rx="10" fill="#fff" stroke="#7a1f1f" stroke-width="2"/><text x="750" y="75" font-size="15" font-weight="700" fill="#7a1f1f">CONCLUSÃO</text><text x="750" y="96">o que se pode AFIRMAR</text><text x="750" y="122" font-style="italic">"ferida de entrada de projétil</text><text x="750" y="138" font-style="italic">de arma de fogo; distância não</text><text x="750" y="154" font-style="italic">determinável pela pele"</text>
+</g>
+<g stroke="#7a1f1f" stroke-width="2.5" marker-end="url(#s)"><line x1="282" y1="110" x2="316" y2="110"/><line x1="582" y1="110" x2="616" y2="110"/></g>
+<text x="450" y="205" text-anchor="middle" font-size="15" font-weight="700" fill="#222">Escala de força das conclusões</text>
+<rect x="40" y="220" width="820" height="22" rx="11" fill="url(#g)"/>
+<g font-size="12" fill="#222" text-anchor="middle">
+<text x="95" y="265" font-weight="700">Incompatível</text><text x="95" y="281">"exclui"</text>
+<text x="255" y="265" font-weight="700">Sem elementos</text><text x="255" y="281">"não é possível</text><text x="255" y="297">afirmar nem negar"</text>
+<text x="450" y="265" font-weight="700">Não se pode afastar</text><text x="450" y="281">possível, mas há</text><text x="450" y="297">outras explicações</text>
+<text x="630" y="265" font-weight="700">Compatível com</text><text x="630" y="281">os achados se ajustam,</text><text x="630" y="297">não são exclusivos</text>
+<text x="800" y="265" font-weight="700">Afirmativo</text><text x="800" y="281">"é", "característico de"</text>
+</g>
+<rect x="40" y="315" width="820" height="52" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="337" text-anchor="middle" font-size="12" fill="#333">Cada degrau acima precisa de mais achados que o sustentem. Conclusão mais forte que a descrição permite = laudo frágil.</text>
+<text x="450" y="355" text-anchor="middle" font-size="12" fill="#333">Uma exclusão bem fundamentada costuma ser mais segura que uma afirmação de compatibilidade.</text>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="340" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Componentes da munição (corte esquemático)</text>
+<text x="230" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#222">A) Cartucho de arma raiada (revólver, pistola)</text>
+<g transform="translate(60,90)">
+<rect x="0" y="20" width="14" height="80" fill="#b8860b"/>
+<rect x="14" y="30" width="190" height="60" fill="#d4a017" stroke="#8a6420"/>
+<rect x="20" y="36" width="180" height="48" fill="#f6e3a8"/>
+<g fill="#555"><circle cx="40" cy="50" r="3"/><circle cx="60" cy="66" r="3"/><circle cx="80" cy="48" r="3"/><circle cx="100" cy="70" r="3"/><circle cx="120" cy="52" r="3"/><circle cx="140" cy="68" r="3"/><circle cx="160" cy="50" r="3"/><circle cx="180" cy="66" r="3"/><circle cx="50" cy="74" r="3"/><circle cx="130" cy="42" r="3"/></g>
+<rect x="0" y="48" width="20" height="24" fill="#a9a9a9" stroke="#555"/>
+<path d="M190 34 L270 34 Q330 60 270 86 L190 86Z" fill="#b87333" stroke="#7a4a1f"/>
+</g>
+<g font-size="12" fill="#222">
+<line x1="70" y1="150" x2="70" y2="215" stroke="#555"/><text x="20" y="232" font-weight="700">Espoleta</text><text x="20" y="248">mistura iniciadora</text><text x="20" y="264">(chumbo, bário, antimônio)</text>
+<line x1="170" y1="160" x2="190" y2="215" stroke="#555"/><text x="165" y="232" font-weight="700">Carga de projeção</text><text x="165" y="248">pólvora</text>
+<line x1="230" y1="120" x2="230" y2="92" stroke="#555"/><text x="210" y="87" font-weight="700">Estojo</text>
+<line x1="330" y1="150" x2="350" y2="215" stroke="#555"/><text x="310" y="232" font-weight="700">Projétil</text><text x="310" y="248">o que sai pelo cano</text>
+</g>
+<text x="680" y="60" text-anchor="middle" font-size="14" font-weight="700" fill="#222">B) Cartucho de espingarda (alma lisa)</text>
+<g transform="translate(520,90)">
+<rect x="0" y="20" width="40" height="80" fill="#b8860b"/><rect x="0" y="48" width="14" height="24" fill="#a9a9a9" stroke="#555"/>
+<rect x="40" y="20" width="250" height="80" fill="#c0392b" opacity=".85"/>
+<rect x="44" y="26" width="50" height="68" fill="#f6e3a8"/>
+<rect x="96" y="26" width="40" height="68" fill="#e0d6c8" stroke="#999"/>
+<g fill="#777"><circle cx="150" cy="38" r="8"/><circle cx="170" cy="38" r="8"/><circle cx="190" cy="38" r="8"/><circle cx="210" cy="38" r="8"/><circle cx="230" cy="38" r="8"/><circle cx="250" cy="38" r="8"/><circle cx="270" cy="38" r="8"/><circle cx="150" cy="60" r="8"/><circle cx="170" cy="60" r="8"/><circle cx="190" cy="60" r="8"/><circle cx="210" cy="60" r="8"/><circle cx="230" cy="60" r="8"/><circle cx="250" cy="60" r="8"/><circle cx="270" cy="60" r="8"/><circle cx="150" cy="82" r="8"/><circle cx="170" cy="82" r="8"/><circle cx="190" cy="82" r="8"/><circle cx="210" cy="82" r="8"/><circle cx="230" cy="82" r="8"/><circle cx="250" cy="82" r="8"/><circle cx="270" cy="82" r="8"/></g>
+</g>
+<g font-size="12" fill="#222">
+<line x1="589" y1="185" x2="589" y2="215" stroke="#555"/><text x="560" y="232" font-weight="700">Pólvora</text>
+<line x1="636" y1="185" x2="660" y2="215" stroke="#555"/><text x="640" y="232" font-weight="700">Bucha</text><text x="640" y="248">separa pólvora</text><text x="640" y="264">e chumbo</text>
+<line x1="730" y1="185" x2="780" y2="215" stroke="#555"/><text x="780" y="232" font-weight="700">Bagos de chumbo</text><text x="780" y="248">vários projéteis</text>
+</g>
+<rect x="20" y="285" width="860" height="42" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="311" text-anchor="middle" font-size="13" fill="#333">Os resíduos da <tspan font-weight="700">espoleta</tspan> (chumbo, bário, antimônio) são os que se procuram nas mãos e roupas do atirador.</text>
+</svg>

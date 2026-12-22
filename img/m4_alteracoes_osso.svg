@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="470" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Trauma × alteração tafonômica no osso (esquemas)</text>
+<g font-size="12" fill="#222" text-anchor="middle">
+<!-- perimortem -->
+<g transform="translate(20,45)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Fratura perimortem</text>
+<path d="M40 60 L95 60 L120 110 L95 160 L40 160Z" fill="#e8dcc0" stroke="#8a7a5a"/><path d="M160 60 L105 60 L130 110 L105 160 L160 160Z" fill="#e8dcc0" stroke="#8a7a5a" transform="translate(10,0)"/>
+<text x="100" y="180">osso fresco: bordas lisas, oblíquas</text><text x="100" y="195">ou em espiral, MESMA cor do osso</text></g>
+<!-- postmortem -->
+<g transform="translate(240,45)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Fratura post mortem</text>
+<path d="M40 60 L95 60 L95 80 L88 80 L88 110 L97 110 L97 140 L92 140 L92 160 L40 160Z" fill="#c9b78f" stroke="#8a7a5a"/>
+<path d="M88 80 L95 80 M88 110 L97 110 M92 140 L97 140" stroke="#fff6dd" stroke-width="4"/>
+<path d="M160 60 L108 60 L108 80 L101 80 L101 110 L110 110 L110 140 L105 140 L105 160 L160 160Z" fill="#c9b78f" stroke="#8a7a5a"/>
+<path d="M101 80 L108 80 M101 110 L110 110 M105 140 L110 140" stroke="#fff6dd" stroke-width="4"/>
+<text x="100" y="180">osso seco: bordas em ângulo reto,</text><text x="100" y="195">"em degrau", cor MAIS CLARA</text></g>
+<!-- roedor -->
+<g transform="translate(460,45)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Roedores</text>
+<rect x="30" y="80" width="140" height="50" rx="20" fill="#e8dcc0" stroke="#8a7a5a"/>
+<g stroke="#8a6a3a" stroke-width="2"><line x1="70" y1="80" x2="72" y2="96"/><line x1="76" y1="80" x2="78" y2="96"/><line x1="84" y1="80" x2="86" y2="98"/><line x1="90" y1="80" x2="92" y2="98"/><line x1="98" y1="80" x2="100" y2="96"/><line x1="104" y1="80" x2="106" y2="96"/><line x1="112" y1="80" x2="114" y2="97"/><line x1="118" y1="80" x2="120" y2="97"/></g>
+<text x="100" y="180">sulcos curtos, paralelos e em pares</text><text x="100" y="195">(dentes incisivos) nas bordas</text></g>
+<!-- carnivoro -->
+<g transform="translate(680,45)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Carnívoros (cães)</text>
+<path d="M40 80 L130 80 Q150 70 160 85 Q150 95 165 105 Q150 115 160 125 Q145 140 130 130 L40 130Z" fill="#e8dcc0" stroke="#8a7a5a"/>
+<g fill="#8a6a3a"><circle cx="80" cy="95" r="4"/><circle cx="96" cy="118" r="4"/><circle cx="112" cy="92" r="3.5"/></g>
+<text x="100" y="180">perfurações (caninos), extremidades</text><text x="100" y="195">roídas, ossos espalhados</text></g>
+<!-- raizes -->
+<g transform="translate(20,260)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Raízes de plantas</text>
+<rect x="30" y="80" width="140" height="50" rx="20" fill="#e8dcc0" stroke="#8a7a5a"/>
+<path d="M45 95 Q70 85 85 100 Q100 115 125 100 Q140 92 158 105 M85 100 Q90 120 110 122" fill="none" stroke="#a0805a" stroke-width="2"/>
+<text x="100" y="180">sulcos sinuosos e ramificados</text><text x="100" y="195">(ácidos das raízes)</text></g>
+<!-- intemperismo -->
+<g transform="translate(240,260)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Intemperismo (sol, chuva)</text>
+<rect x="30" y="80" width="140" height="50" rx="20" fill="#f3efe4" stroke="#8a7a5a"/>
+<path d="M50 90 L150 92 M55 105 L145 103 M60 118 L140 120 M95 85 L98 125" stroke="#a89878" stroke-width="1.5"/>
+<text x="100" y="180">osso branqueado, rachaduras</text><text x="100" y="195">longitudinais, descamação</text></g>
+<!-- queima -->
+<g transform="translate(460,260)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Fogo</text>
+<rect x="25" y="70" width="38" height="70" fill="#5b3a1e"/><rect x="63" y="70" width="38" height="70" fill="#1c1c1c"/><rect x="101" y="70" width="38" height="70" fill="#9a9a9a"/><rect x="139" y="70" width="38" height="70" fill="#f2f2f2" stroke="#ccc"/>
+<g font-size="10"><text x="44" y="155">marrom</text><text x="82" y="155">preto</text><text x="120" y="155">cinza</text><text x="158" y="155">branco</text></g>
+<text x="100" y="180">temperatura crescente →</text><text x="100" y="195">(carbonizado → calcinado)</text></g>
+<!-- corte -->
+<g transform="translate(680,260)"><rect width="200" height="200" rx="8" fill="#fff" stroke="#c9a9a9"/>
+<text x="100" y="22" font-weight="700" font-size="13" fill="#7a1f1f">Marca de corte (trauma)</text>
+<rect x="30" y="80" width="140" height="50" rx="20" fill="#e8dcc0" stroke="#8a7a5a"/>
+<path d="M70 80 L78 104 L86 80" fill="#c9b78f" stroke="#7a1f1f" stroke-width="1.5"/>
+<text x="100" y="180">sulco em "V", reto, bordas nítidas</text><text x="100" y="195">≠ arranhão de pisoteio/raiz</text></g>
+</g>
+</svg>

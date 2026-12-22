@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="480" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Amostras para toxicologia post mortem e o que cada uma informa</text>
+<g transform="translate(450,45)" fill="#f1d9c9" stroke="#b08b78">
+<circle cx="0" cy="40" r="30"/><rect x="-12" y="68" width="24" height="14"/>
+<rect x="-55" y="80" width="110" height="170" rx="18"/>
+<rect x="-80" y="85" width="22" height="150" rx="10"/><rect x="58" y="85" width="22" height="150" rx="10"/>
+<rect x="-48" y="252" width="40" height="160" rx="14"/><rect x="8" y="252" width="40" height="160" rx="14"/>
+</g>
+<g fill="#7a1f1f"><circle cx="440" cy="80" r="6"/><circle cx="465" cy="62" r="6"/><circle cx="460" cy="160" r="6"/><circle cx="425" cy="185" r="6"/><circle cx="470" cy="200" r="6"/><circle cx="450" cy="275" r="6"/><circle cx="428" cy="320" r="6"/></g>
+<g stroke="#7a1f1f" stroke-width="1.5"><line x1="440" y1="80" x2="300" y2="80"/><line x1="465" y1="62" x2="600" y2="62"/><line x1="460" y1="160" x2="600" y2="150"/><line x1="425" y1="185" x2="300" y2="185"/><line x1="470" y1="200" x2="600" y2="240"/><line x1="450" y1="275" x2="600" y2="330"/><line x1="428" y1="320" x2="300" y2="320"/></g>
+<g font-size="12" fill="#222">
+<text x="290" y="75" text-anchor="end" font-weight="700">Humor vítreo (olho)</text><text x="290" y="92" text-anchor="end">álcool, eletrólitos; protegido</text><text x="290" y="107" text-anchor="end">da putrefação e da redistribuição</text>
+<text x="608" y="58" font-weight="700">Cabelo</text><text x="608" y="75">uso ao longo de meses</text><text x="608" y="90">(≈ 1 cm por mês)</text>
+<text x="608" y="146" font-weight="700">Sangue do coração</text><text x="608" y="163">triagem; sofre redistribuição</text>
+<text x="290" y="180" text-anchor="end" font-weight="700">Fígado e bile</text><text x="290" y="197" text-anchor="end">concentram medicamentos e drogas</text>
+<text x="608" y="236" font-weight="700">Conteúdo gástrico</text><text x="608" y="253">comprimidos, grânulos, quantidade</text><text x="608" y="268">ingerida recentemente</text>
+<text x="608" y="326" font-weight="700">Urina (bexiga)</text><text x="608" y="343">triagem; detecta uso nos dias</text><text x="608" y="358">anteriores, não a dose no momento</text>
+<text x="290" y="315" text-anchor="end" font-weight="700" fill="#7a1f1f">Sangue PERIFÉRICO (veia femoral)</text><text x="290" y="332" text-anchor="end">a amostra preferida para</text><text x="290" y="347" text-anchor="end">quantificar e interpretar</text>
+</g>
+<rect x="20" y="420" width="860" height="48" rx="8" fill="#fdf6e3" stroke="#d4a017"/>
+<text x="450" y="441" text-anchor="middle" font-size="12" fill="#333">Corpos decompostos: larvas de moscas, músculo, medula óssea. Tubos com fluoreto de sódio, refrigeração ou congelamento,</text>
+<text x="450" y="459" text-anchor="middle" font-size="12" fill="#333">frascos bem cheios (voláteis), identificação, lacre e cadeia de custódia.</text>
+</svg>

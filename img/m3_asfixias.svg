@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Segoe UI, Arial, sans-serif">
+<rect width="900" height="300" fill="#faf6f6"/>
+<text x="450" y="28" text-anchor="middle" font-size="17" font-weight="700" fill="#7a1f1f">Classificação das asfixias mecânicas pelo mecanismo</text>
+<rect x="330" y="45" width="240" height="40" rx="8" fill="#7a1f1f"/><text x="450" y="71" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ASFIXIAS MECÂNICAS</text>
+<g stroke="#7a1f1f" stroke-width="2" fill="none"><path d="M450 85 L450 105 M120 105 L780 105 M120 105 L120 125 M340 105 L340 125 M560 105 L560 125 M780 105 L780 125"/></g>
+<g text-anchor="middle" fill="#222">
+<rect x="20" y="125" width="200" height="155" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="120" y="150" font-size="13" font-weight="700" fill="#7a1f1f">Constrição do pescoço</text><text x="120" y="180" font-size="12">• enforcamento</text><text x="120" y="202" font-size="12">• estrangulamento</text><text x="120" y="224" font-size="12">• esganadura</text>
+<rect x="240" y="125" width="200" height="155" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="340" y="150" font-size="13" font-weight="700" fill="#7a1f1f">Oclusão de orifícios</text><text x="340" y="166" font-size="13" font-weight="700" fill="#7a1f1f">e vias aéreas</text><text x="340" y="195" font-size="12">• sufocação direta</text><text x="340" y="215" font-size="12">(mão, travesseiro, saco,</text><text x="340" y="233" font-size="12">corpo estranho na garganta)</text>
+<rect x="460" y="125" width="200" height="155" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="560" y="150" font-size="13" font-weight="700" fill="#7a1f1f">Compressão do tórax</text><text x="560" y="180" font-size="12">• sufocação indireta</text><text x="560" y="200" font-size="12">(multidões, desabamentos,</text><text x="560" y="218" font-size="12">pessoa sobre a vítima)</text>
+<rect x="680" y="125" width="200" height="155" rx="8" fill="#fff" stroke="#7a1f1f"/><text x="780" y="150" font-size="13" font-weight="700" fill="#7a1f1f">Mudança do meio</text><text x="780" y="180" font-size="12">• gasoso: confinamento,</text><text x="780" y="198" font-size="12">gases irrespiráveis</text><text x="780" y="222" font-size="12">• líquido: afogamento</text><text x="780" y="246" font-size="12">• sólido: soterramento</text>
+</g>
+</svg>
